@@ -1,4 +1,3 @@
-use std::cmp::Ordering;
 use std::collections::HashMap;
 use std::fmt::Display;
 use std::str::FromStr;
@@ -65,10 +64,10 @@ impl DistanceMatrix {
         for start in Color::iter() {
             for end in Color::iter() {
                 let (start, end) = (start as u8, end as u8);
-                let distance = match start.cmp(&end) {
-                    Ordering::Equal => count,
-                    Ordering::Less => end - start,
-                    Ordering::Greater => count - (start - end),
+                let distance = if start < end {
+                    end - start
+                } else {
+                    count - (start - end)
                 };
                 matrix[(start as usize, end as usize)] = distance;
             }
