@@ -1,0 +1,17 @@
+[package]
+name = "year2026"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow = { workspace = true }
+strum = { workspace = true }
+strum_macros = { workspace = true }
+
+aoc_lib = { path = "../aoc_lib" }
+
+[dev-dependencies]
+test-case = { workspace = true }
+
+[lints]
+workspace = true

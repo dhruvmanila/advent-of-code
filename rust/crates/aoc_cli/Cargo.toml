@@ -16,6 +16,7 @@ ureq = { workspace = true }
 year2023 = { path = "../year2023" }
 year2024 = { path = "../year2024" }
 year2025 = { path = "../year2025" }
+year2026 = { path = "../year2026" }
 
 [lints]
 workspace = true
