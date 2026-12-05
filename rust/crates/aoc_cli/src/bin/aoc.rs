@@ -94,6 +94,8 @@ fn main() -> Result<()> {
         2026 => match day.as_inner() {
             1 => year2026::day01::solve(&input),
             2 => year2026::day02::solve(&input),
+            3 => year2026::day03::solve(&input),
+            4 => year2026::day04::solve(&input),
             _ => Err(anyhow!("No solution available")),
         },
         _ => Err(anyhow!("No solution available")),
